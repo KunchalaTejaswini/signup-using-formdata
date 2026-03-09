@@ -1,0 +1,30 @@
+.App {
+  text-align: center;
+}
+
+form{
+  background-color:chartreuse;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 50px;
+
+}
+form label{
+  display:inline-block;
+  margin-bottom: 10px;
+  width:250px;
+
+}
+
+.profilePic{
+  width:200px;
+  height:200px;
+  border-radius:2px solid black;
+  object-fit: contain;
+
+}
+img{
+  width:100px;
+  height:100px;
+}
